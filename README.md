@@ -23,7 +23,7 @@ npm start
 
 ## Deploy on Vercel
 
-1. Import `techmannih/portfolio2` into Vercel.
+1. Import `techmannih/protfolio2` into Vercel.
 2. Select **Next.js**, keep the root directory at the repository root, and use Node.js **22.x**.
 3. Keep the build command as `npm run build` and the output directory at the Next.js default.
 4. Deploy the `main` branch. Future pushes can deploy through the Vercel GitHub integration.

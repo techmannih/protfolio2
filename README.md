@@ -28,7 +28,7 @@ npm start
 3. Keep the build command as `npm run build` and the output directory at the Next.js default.
 4. Deploy the `main` branch. Future pushes can deploy through the Vercel GitHub integration.
 
-No database or API credentials are needed. The application reads Vercel's `VERCEL_PROJECT_PRODUCTION_URL` to generate its sitemap and metadata. If using a custom canonical domain, set `NEXT_PUBLIC_SITE_URL` to its full HTTPS URL and redeploy. See [Vercel's environment-variable reference](https://vercel.com/docs/environment-variables/system-environment-variables#vercel_project_production_url).
+No database or API credentials are needed. The live portfolio is [techmannih.vercel.app](https://techmannih.vercel.app). Sitemap and metadata use this public domain by default. To change it, set `NEXT_PUBLIC_SITE_URL` to the full HTTPS URL and redeploy.
 
 ## Content
 

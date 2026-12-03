@@ -40,7 +40,7 @@ export default function Resume() {
           <Image
             src="/resume-preview.png"
             alt="Manish Chaudhary resume — one page PDF preview"
-            width={1391}
+            width={1273}
             height={1800}
             priority
             sizes="(max-width: 880px) 100vw, 880px"

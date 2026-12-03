@@ -1,0 +1,138 @@
+[
+  {
+    "name": "tscircuit",
+    "id": "tscircuit",
+    "count": 1086,
+    "summary": "Contract development and open-source maintenance across shared libraries, web interfaces, APIs and developer tools. Code owner for four repositories, with 1k+ merged pull requests across the organization.",
+    "links": [
+      {
+        "label": "Merged pull requests",
+        "url": "https://github.com/search?q=author%3Atechmannih%20is%3Apr%20is%3Amerged%20org%3Atscircuit&type=pullrequests"
+      },
+      {
+        "label": "Renderer regression tests",
+        "url": "https://github.com/tscircuit/circuit-to-canvas/pull/308"
+      }
+    ]
+  },
+  {
+    "name": "Antiwork",
+    "id": "antiwork",
+    "count": 2,
+    "summary": "Two focused Gumboard changes during my Antiwork contract: an empty-state positioning fix and a board note-count API fix with an end-to-end regression test. My contract also included client-tool caching and retrieval work on Helper.",
+    "links": [
+      {
+        "label": "gumboard #471",
+        "url": "https://github.com/antiwork/gumboard/commit/72da8cade61cf57e8ab1c56234db4c40fa4aca6a"
+      },
+      {
+        "label": "gumboard #202",
+        "url": "https://github.com/antiwork/gumboard/commit/1ec5d550784cd40505095eb8217b3b23257e21e4"
+      }
+    ]
+  },
+  {
+    "name": "JSON Schema",
+    "id": "json-schema",
+    "count": 16,
+    "summary": "Contributed across the JSON Schema website, conference, tour and landscape repositories. Work included calendar/timezone handling, documentation improvements and frontend fixes.",
+    "links": [
+      {
+        "label": "website #1060",
+        "url": "https://github.com/json-schema-org/website/pull/1060"
+      },
+      {
+        "label": "website #1312",
+        "url": "https://github.com/json-schema-org/website/pull/1312"
+      }
+    ]
+  },
+  {
+    "name": "Eclipse SW360",
+    "id": "eclipse-sw360",
+    "count": 8,
+    "summary": "Contributed website and documentation changes, including event listings and detail pages, installation guidance, navigation and responsive presentation.",
+    "links": [
+      {
+        "label": "sw360.website #116",
+        "url": "https://github.com/eclipse-sw360/sw360.website/pull/116"
+      },
+      {
+        "label": "sw360.website #108",
+        "url": "https://github.com/eclipse-sw360/sw360.website/pull/108"
+      }
+    ]
+  },
+  {
+    "name": "AsyncAPI",
+    "id": "asyncapi",
+    "count": 3,
+    "summary": "Contributed a VS Code visualizer save-behavior fix and two conference-website improvements.",
+    "links": [
+      {
+        "label": "vs-asyncapi-preview #281",
+        "url": "https://github.com/asyncapi/vs-asyncapi-preview/pull/281"
+      },
+      {
+        "label": "conference-website #409",
+        "url": "https://github.com/asyncapi/conference-website/pull/409"
+      }
+    ]
+  },
+  {
+    "name": "ESLint",
+    "id": "eslint",
+    "count": 2,
+    "summary": "Added tests for Unicode character utilities and regular-expression validation across ECMAScript versions and Unicode modes.",
+    "links": [
+      {
+        "label": "eslint #20622",
+        "url": "https://github.com/eslint/eslint/pull/20622"
+      },
+      {
+        "label": "eslint #20601",
+        "url": "https://github.com/eslint/eslint/pull/20601"
+      }
+    ]
+  },
+  {
+    "name": "Keploy",
+    "id": "keploy",
+    "count": 1,
+    "summary": "Updated the website footer to derive the copyright year dynamically.",
+    "links": [
+      {
+        "label": "website #86",
+        "url": "https://github.com/keploy/website/pull/86"
+      }
+    ]
+  },
+  {
+    "name": "NITRR Open Source Community",
+    "id": "nitrr",
+    "count": 1,
+    "summary": "Fixed the project team layout so administrator and contributor content stays inside its container on smaller screens.",
+    "links": [
+      {
+        "label": "Responsive project team layout",
+        "url": "https://github.com/NITRR-Open-Source-Community/NOSC-Website/pull/114"
+      }
+    ]
+  },
+  {
+    "name": "OSCode Community",
+    "id": "oscode",
+    "count": 3,
+    "summary": "Contributed responsive website styling, including testimonial typography and page layout fixes.",
+    "links": [
+      {
+        "label": "Responsive testimonials",
+        "url": "https://github.com/OSCode-Community/OSCodeCommunitySite/pull/1315"
+      },
+      {
+        "label": "Website responsiveness",
+        "url": "https://github.com/OSCode-Community/OSCodeCommunitySite/pull/1303"
+      }
+    ]
+  }
+]

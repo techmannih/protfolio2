@@ -3,6 +3,7 @@ import groups from "@/data/contributions.json";
 // Earnings and remote contract scope confirmed by Manish on 2 December 2026.
 // Algora bounties are included in total earnings, not an additional amount.
 export const careerHighlights = {
+  tscircuitDeveloperPeriod: "May 2026 – Present",
   totalEarnings: "$20k+",
   algoraBounties: "$1.5k+",
   algoraUrl: "https://algora.io/profile/techmannih",

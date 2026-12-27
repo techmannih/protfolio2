@@ -78,7 +78,7 @@ export function HeroCover() {
 
             <div className="max-w-[34rem] border-l-2 border-accent/65 pl-4 sm:pl-5 md:mt-6 lg:mt-7">
               <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground">
-                Recent contract at
+                Currently at
                 <a
                   href="https://tscircuit.com/"
                   target="_blank"
@@ -95,15 +95,16 @@ export function HeroCover() {
                   tscircuit <ArrowUpRight aria-hidden className="h-3.5 w-3.5" />
                 </a>
                 <span className="rounded border border-accent/20 bg-background/60 px-1.5 py-0.5 text-[11px] font-medium text-accent">
-                  May–Nov 2026
+                  {careerHighlights.tscircuitDeveloperPeriod}
                 </span>
               </p>
               <p className="mt-2.5 text-xl font-medium tracking-tight sm:text-2xl">
                 Building web apps and developer tools.
               </p>
               <p className="mt-2 text-pretty text-sm leading-relaxed text-muted-foreground sm:text-base">
-                Contract engineering and open source, with{" "}
-                {githubStats.total.displayCount} merged pull requests on GitHub.
+                I build electronics design tools with TypeScript, React and
+                Node.js. I’ve contributed {githubStats.total.displayCount}{" "}
+                merged pull requests across GitHub.
               </p>
             </div>
 

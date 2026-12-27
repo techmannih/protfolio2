@@ -3,7 +3,7 @@
     "name": "tscircuit",
     "id": "tscircuit",
     "count": 1086,
-    "summary": "Contract development and open-source maintenance across shared libraries, web interfaces, APIs and developer tools. Code owner for four repositories, with 1k+ merged pull requests across the organization.",
+    "summary": "I build web interfaces, APIs and developer tools at tscircuit. My 1k+ merged pull requests include open-source work across the organization, where I maintained four TypeScript repositories.",
     "links": [
       {
         "label": "Merged pull requests",
@@ -19,7 +19,7 @@
     "name": "Antiwork",
     "id": "antiwork",
     "count": 2,
-    "summary": "Two focused Gumboard changes during my Antiwork contract: an empty-state positioning fix and a board note-count API fix with an end-to-end regression test. My contract also included client-tool caching and retrieval work on Helper.",
+    "summary": "At Antiwork, I fixed Gumboard’s empty state and corrected note counts in the board API. I added an end-to-end regression test and implemented client-tool caching for Helper.",
     "links": [
       {
         "label": "gumboard #471",

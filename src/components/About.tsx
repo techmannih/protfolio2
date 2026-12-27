@@ -11,7 +11,7 @@ const points: ReactNode[] = [
     <strong className="font-mono font-medium text-foreground">
       $20,000 USD
     </strong>{" "}
-    through contract development and open-source work, including{" "}
+    through software development and open-source work, including projects at{" "}
     <a
       href="https://github.com/antiwork"
       target="_blank"
@@ -84,25 +84,21 @@ export function About() {
             <strong className="font-medium text-foreground">
               software developer based in Faridabad, India
             </strong>
-            . I’ve worked on contract engineering at tscircuit and Antiwork, and
-            built frontend features for Voyex and Conch ERP at Prodigal AI.
+            . At tscircuit, I build tools that help people compare electronic
+            components, design circuits and inspect PCB layouts.
           </p>
           <p>
-            I build web applications, API integrations and developer tools with{" "}
+            I use{" "}
             <strong className="font-medium text-foreground">
               TypeScript, React, Next.js and Node.js
-            </strong>
-            . My work spans interfaces, database-backed workflows, reusable
-            packages and automated tests.
+            </strong>{" "}
+            to build web applications and APIs. At Antiwork, I added PostgreSQL
+            caching to Helper and fixed inaccurate note counts in Gumboard.
           </p>
           <p>
-            Across{" "}
-            <strong className="font-medium text-foreground">
-              {careerHighlights.remoteStartups} remote startups
-            </strong>
-            , I’ve worked on features from the interface through backend
-            integration and regression testing, alongside maintaining
-            open-source libraries.
+            I’ve also maintained open-source libraries and written regression
+            tests. I’m interested in using LLMs to automate repetitive tasks for
+            developers.
           </p>
         </div>
         <ul className="min-w-0 divide-y divide-line/80 border-y border-line/80">

@@ -33,7 +33,7 @@ export function PageRail() {
             current", not another nameplate. */}
         <div>
           <p className="mb-4 text-xs font-medium text-muted-foreground">
-            Recent contract
+            Current role
           </p>
           <a
             href="/work/tscircuit/"
@@ -53,7 +53,10 @@ export function PageRail() {
                 tscircuit
               </span>
               <span className="block text-xs text-muted-foreground">
-                Software Developer · May–Nov 2026
+                Software Developer
+              </span>
+              <span className="block text-xs text-muted-foreground">
+                {careerHighlights.tscircuitDeveloperPeriod}
               </span>
             </span>
           </a>

@@ -44,8 +44,8 @@ export function SiteFooter() {
               </span>
             </p>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Software developer building web applications, APIs and developer
-              tools. Contract engineering and open-source maintenance.
+              Software Developer at tscircuit. I build web applications, APIs
+              and open-source tools for electronics design.
             </p>
             <a
               href="mailto:manishchaudharyttt@gmail.com"

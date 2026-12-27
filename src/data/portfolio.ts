@@ -1,4 +1,5 @@
 import githubStats from "@/data/github-stats.json";
+import { careerHighlights } from "@/data/career-highlights";
 
 export const profile = {
   name: "Manish Chaudhary",
@@ -24,17 +25,17 @@ export const experiences: Work[] = [
   {
     slug: "tscircuit",
     company: "tscircuit",
-    role: "Contract development & open source",
-    period: "Dec 2024 – Nov 2026",
+    role: "Software Developer",
+    period: careerHighlights.tscircuitDeveloperPeriod,
     mark: "ts",
-    summary: `${githubStats.tscircuit.displayCount} merged PRs across the organization, spanning contributor, maintainer and contract roles. Built shared TypeScript libraries, web interfaces, API integrations and developer tools.`,
+    summary: `I build tools for circuit design, component selection and PCB visualization. Since December 2024, I’ve contributed ${githubStats.tscircuit.displayCount} merged pull requests across my roles as a contributor, maintainer and software developer.`,
     tags: ["TypeScript", "React", "Node.js", "APIs", "Testing"],
     roles: [
       {
-        title: "Software Developer · Contract",
-        period: "May – Nov 2026",
+        title: "Software Developer",
+        period: careerHighlights.tscircuitDeveloperPeriod,
         description:
-          "Built API integrations, data import/export workflows, browser interfaces and developer tooling.",
+          "I build React and TypeScript interfaces, integrate supplier APIs and develop tools for inspecting and exporting circuit designs.",
       },
       {
         title: "Open-Source Maintainer",
@@ -50,10 +51,11 @@ export const experiences: Work[] = [
       },
     ],
     highlights: [
-      "Integrated supplier and component data through typed APIs, with reusable libraries for part selection and reference-design workflows.",
-      "Built a React and Express comparison application with input validation, aligned visual overlays and per-item difference metrics.",
-      "Worked on bill-of-materials generation, supplier stock and pricing data, and CSV/PDF export in System Block Designer.",
-      "Improved data import/export, browser rendering and CLI workflows; added deterministic fixtures and regression tests across package boundaries.",
+      "Built a React and Express comparison tool that flags mismatched pins even when two component footprints look identical.",
+      "Extended TI Block Builder with an editable rearview mirror circuit using React Flow and TypeScript. Fixed code generation for nested Texas Instruments components.",
+      "Integrated pricing and stock APIs into System Block Designer. Removed duplicate requests and kept parts visible when suppliers failed to respond.",
+      "Reduced the obstacle count from 1,430 to 475 in a PCB routing test and closed gaps along keepout boundaries.",
+      "Aligned Canvas and SVG rendering in PCB Viewer and automated regression tests with GitHub Actions.",
       "Listed in CODEOWNERS for footprinter, jscad-electronics, schematic-symbols and circuit-to-canvas.",
     ],
     links: [
@@ -64,6 +66,14 @@ export const experiences: Work[] = [
       {
         label: "Comparison application",
         url: "https://github.com/techmannih/footprinter-jlcpcb-validator",
+      },
+      {
+        label: "TI Block Builder",
+        url: "https://github.com/tscircuit/ti/pull/189",
+      },
+      {
+        label: "PCB routing fix",
+        url: "https://github.com/tscircuit/core/pull/4669",
       },
       {
         label: "Renderer regression tests",
@@ -78,11 +88,11 @@ export const experiences: Work[] = [
   {
     slug: "antiwork",
     company: "Antiwork",
-    role: "Software Developer · Contract",
+    role: "Software Developer",
     period: "Aug – Sep 2025",
     mark: "AW",
     summary:
-      "Contract software development across Helper and Gumboard, covering chat APIs, database-backed tool caching, product fixes and automated tests.",
+      "Added customer-specific tool caching to Helper and corrected board note counts in Gumboard.",
     tags: [
       "TypeScript",
       "Next.js",
@@ -93,7 +103,7 @@ export const experiences: Work[] = [
     ],
     roles: [
       {
-        title: "Software Developer · Contract",
+        title: "Software Developer",
         period: "Aug – Sep 2025",
         description:
           "Developed Helper client-tool workflows and contributed API and interface fixes to Gumboard.",

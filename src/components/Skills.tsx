@@ -15,12 +15,12 @@ const categories = [
   {
     name: "Backend",
     icon: ServerCog,
-    items: ["TypeScript", "Node.js", "Express", "REST APIs", "Bun"],
+    items: ["TypeScript", "Node.js", "Express", "REST APIs", "Redis", "BullMQ"],
   },
   {
     name: "Databases & ORMs",
     icon: Database,
-    items: ["PostgreSQL", "MongoDB", "MySQL", "Drizzle ORM"],
+    items: ["SQL", "PostgreSQL", "Drizzle ORM", "MySQL", "MongoDB"],
   },
   {
     name: "Testing",

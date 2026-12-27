@@ -62,7 +62,7 @@ export function ProjectsHome() {
                       rel="noreferrer"
                       className="inline-flex min-h-10 items-center text-sm text-muted-foreground hover:underline"
                     >
-                      {l.label === "View source" ? "Code" : "Live demo"}
+                      {l.label === "View source" ? "Code" : l.label}
                     </a>
                   ))}
                 </div>

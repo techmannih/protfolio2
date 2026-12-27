@@ -164,18 +164,24 @@ export const products: Project[] = [
     year: "2026",
     summary:
       "A shared ticket inbox and customer portal that keep conversations, assignments and internal notes in one workspace.",
-    tags: ["Next.js", "React", "Node.js", "PostgreSQL", "Drizzle ORM"],
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "Drizzle ORM",
+    ],
     visual: "supportdesk",
     problem:
       "Small support teams need to manage customer requests without losing ownership or exposing internal conversations. Customers should see their own tickets, while agents need a shared view of the work.",
     approach:
-      "Built a Next.js application with a Node.js API, workspace memberships and role-based authorization. The inbox connects ticket assignment, public replies and private notes; the customer portal gives each customer access to their own requests. A Drizzle data layer supports PostgreSQL and a local SQLite setup.",
+      "I built the inbox and portal in Next.js with a Node.js API. The API checks workspace membership and role on every request. Agents can assign and prioritize tickets, while customers can only read their own requests. I used Drizzle ORM with PostgreSQL and added a local SQLite setup.",
     outcomes: [
-      "Workspace creation, expiring agent invitations and session-based access for owners, agents and customers.",
-      "Ticket search, status and priority filters, assignee filters and cursor-based pagination.",
-      "Public replies, staff-only notes, activity history and a ticket lifecycle that reopens resolved requests after a customer follow-up.",
-      "A help library with draft, published and archived articles.",
-      "Atomic ticket updates and idempotent mutations, with integration and browser tests covering access boundaries and support workflows.",
+      "Separated internal notes from public reply drafts. A browser regression test checks that switching editors keeps private text out of customer replies.",
+      "Added ticket search, priority and assignee filters, cursor-based pagination and an activity history.",
+      "Built expiring agent invitations and a help library where owners can draft, publish and archive articles.",
+      "Measured 10.88 ms p95 latency across 300 first-page requests in a local PGlite benchmark. Six concurrent clients queried a 5,000-ticket workspace, fetching 30 tickets per request.",
     ],
     links: [
       {
@@ -183,8 +189,12 @@ export const products: Project[] = [
         url: "https://github.com/techmannih/supportdesk",
       },
       { label: "Live demo", url: "https://supportdesk-802.pages.dev" },
+      {
+        label: "Benchmark",
+        url: "https://github.com/techmannih/supportdesk/blob/main/docs/benchmark.md",
+      },
     ],
-    note: "Source available on GitHub. Cover: SupportDesk homepage screenshot.",
+    note: "The benchmark measures the request handler and database locally. It excludes network and browser time.",
   },
   {
     slug: "hookrelay",
@@ -193,18 +203,17 @@ export const products: Project[] = [
     year: "2026",
     summary:
       "An event API and delivery console with signed webhooks, durable retries and a clear history of every attempt.",
-    tags: ["TypeScript", "Node.js", "PostgreSQL", "Redis", "BullMQ"],
+    tags: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "Redis", "BullMQ"],
     visual: "hookrelay",
     problem:
       "A webhook can fail after an event is accepted, and a retry can create duplicate processing. Developers need durable delivery, authenticated requests and enough history to diagnose and replay failures.",
     approach:
-      "Built a Next.js console and Node.js API backed by PostgreSQL, with a transactional outbox and a separate delivery worker. Redis and BullMQ handle queued work. Idempotency keys prevent duplicate event creation, while worker leases support recovery when a process stops mid-delivery.",
+      "I built a Next.js console and a Node.js API that stores events and pending deliveries together in PostgreSQL. A separate worker uses Redis and BullMQ to schedule retries. Idempotency keys prevent duplicate events, and the dashboard shows each delivery attempt.",
     outcomes: [
-      "Workspace-scoped API keys, endpoint subscriptions and an event API that saves events and outbox records in one transaction.",
-      "Timestamped HMAC signatures, encrypted signing secrets and receiver-side event deduplication.",
-      "Bounded exponential retries for transient failures, with response codes, durations and errors recorded for each attempt.",
-      "Manual replay that preserves the event identity and keeps earlier attempt history intact.",
-      "Integration tests for PostgreSQL, Redis/BullMQ, worker recovery and the signed receiver flow.",
+      "Added scoped API keys, timestamped HMAC signatures and duplicate detection at the receiver.",
+      "Implemented exponential backoff and manual replay. Replaying a delivery preserves its event ID and attempt history.",
+      "Simulated queue loss and verified that the worker recovered pending deliveries from PostgreSQL without duplicate receipts.",
+      "Tested 112 events in a separate local benchmark. The receiver returned HTTP 503 on 32 first attempts. All 32 deliveries succeeded on retry.",
     ],
     links: [
       {
@@ -212,8 +221,12 @@ export const products: Project[] = [
         url: "https://github.com/techmannih/hookrelay",
       },
       { label: "Live demo", url: "https://hookrelay-d0e.pages.dev" },
+      {
+        label: "Benchmark",
+        url: "https://github.com/techmannih/hookrelay/blob/main/docs/benchmark.md",
+      },
     ],
-    note: "The demo sends webhooks to approved built-in receivers. Source available on GitHub. Cover: HookRelay delivery overview screenshot.",
+    note: "The demo sends webhooks to built-in receivers. The local retry benchmark used SQLite and a local HTTP receiver.",
   },
 ];
 export const stack = [
@@ -224,7 +237,16 @@ export const stack = [
   },
   {
     name: "Backend & data",
-    items: ["Node.js", "Express", "REST APIs", "MongoDB"],
+    items: [
+      "Node.js",
+      "Express",
+      "REST APIs",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "MongoDB",
+      "Redis",
+      "BullMQ",
+    ],
   },
   {
     name: "Quality",
